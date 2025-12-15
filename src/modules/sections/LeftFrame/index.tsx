@@ -13,7 +13,7 @@ type LeftFrameProps = {
 
 
 
-export const LeftFrame: React.FC<LeftFrameProps> = ({ weather, city, isLoading = false }) => {
+export const LeftFrame= React.memo<LeftFrameProps>(({ weather, city, isLoading = false }) => {
     if (isLoading || !weather) {
         return (
             <div className="left-frame">
@@ -83,7 +83,7 @@ export const LeftFrame: React.FC<LeftFrameProps> = ({ weather, city, isLoading =
             </div>
         </div>
     );
-};
+});
 
 const getTemperatureData = (weather: WeatherData | null) => {
     const todayForecast = weather?.forecast?.forecastday?.[0]?.day || null;

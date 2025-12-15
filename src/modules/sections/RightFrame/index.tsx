@@ -11,7 +11,7 @@ type RightFrameProps = {
     isLoading: boolean;
 }
 
-export const RightFrame:React.FC<RightFrameProps> = ({weather, isLoading}) => {
+export const RightFrame = React.memo<RightFrameProps>(({weather, isLoading}) => {
     if (isLoading || !weather) {
         return (
             <div className="right-frame">
@@ -66,4 +66,4 @@ export const RightFrame:React.FC<RightFrameProps> = ({weather, isLoading}) => {
             </div>
         </div>
     )
-}
+});
