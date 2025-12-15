@@ -1,0 +1,14 @@
+@use "./_fonts.scss";
+@mixin card {
+  filter: drop-shadow(2px 4px 5px rgba(0,0,0,0.25) );
+  background: rgba(37,34,34,25);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+@mixin frame {
+  padding: 2.5rem 3rem;
+  border-image: linear-gradient(-25deg, rgba(255,255,255, 0.1), rgba(153,153,153, 0.8)) 1;
+  border-radius: 1.75rem;
+  font-family: fonts.$font-regular;
+  background: rgba(255,255,255,0.1);
+}
